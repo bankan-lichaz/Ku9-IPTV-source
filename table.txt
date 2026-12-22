@@ -8,7 +8,7 @@ yesterday
 
 组播_内蒙古电信.txt
 更新组播源
-10 days ago
+11 days ago
 
 组播_北京电信.txt
 更新组播源
@@ -20,7 +20,7 @@ yesterday
 
 组播_吉林电信.txt
 更新组播源
-5 days ago
+6 days ago
 
 组播_四川电信.txt
 更新组播源
@@ -28,15 +28,15 @@ yesterday
 
 组播_四川移动.txt
 更新组播源
-5 days ago
+6 days ago
 
 组播_四川联通.txt
 更新组播源
-5 days ago
+6 days ago
 
 组播_天津电信.txt
 更新组播源
-5 days ago
+6 days ago
 
 组播_天津联通.txt
 更新组播源
@@ -92,7 +92,7 @@ yesterday
 
 组播_江西电信.txt
 更新组播源
-5 days ago
+6 days ago
 
 组播_河北电信.txt
 更新组播源
@@ -136,7 +136,7 @@ yesterday
 
 组播_甘肃电信.txt
 更新组播源
-305 days ago
+306 days ago
 
 组播_福建电信.txt
 更新组播源
@@ -144,11 +144,11 @@ yesterday
 
 组播_福建联通.txt
 更新组播源
-21 days ago
+22 days ago
 
 组播_贵州电信.txt
 更新组播源
-5 days ago
+6 days ago
 
 组播_辽宁联通.txt
 更新组播源
